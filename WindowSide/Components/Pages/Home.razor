@@ -1,0 +1,77 @@
+﻿@page "/"
+
+<PageTitle>User Profile</PageTitle>
+
+<div class="container">
+
+    
+    <div class="flex justify-center">
+        <img src="/images/lock.jpg" 
+        class="rounded-full border-4 border-indigo-500 shadow-md w-24 h-24 sm:w-32 sm:h-32 object-cover" 
+        />
+    </div>
+
+   @*  @if (!IsEditing)
+    {
+        
+        <div class="text-center sm:text-left mt-4 sm:mt-0">
+            <h2 class="text-xl sm:text-3xl md:text-3xl font-bold text-gray-800">@User.Name</h2>
+            <p class="text-sm sm:text-base md:text-lg text-gray-500">@User.Email</p>
+            <p class="text-sm sm:text-base md:text-lg text-gray-500">@User.Phone</p>
+        </div>
+
+        
+        <div class="mt-6">
+            <button class="px-5 py-2 bg-indigo-600 text-black font-semibold rounded-lg shadow hover:bg-indigo-700 transition"
+                    @onclick="() => IsEditing = true">
+                 Edit Profile
+            </button>
+        </div>
+    }
+    else
+    {
+        
+        <EditForm Model="@User" OnValidSubmit="SaveProfile">
+            <div class="space-y-3 mt-4">
+                <input class="w-full border rounded p-2" @bind="User.Name" placeholder="Full Name" />
+                <input class="w-full border rounded p-2" @bind="User.Email" placeholder="Email" />
+                <input class="w-full border rounded p-2" @bind="User.Phone" placeholder="Phone" />
+            </div>
+
+            <div class="flex justify-center mt-4 space-x-3">
+                <button type="submit" class="px-5 py-2 bg-green-600 text-black font-semibold rounded-lg shadow hover:bg-green-700 transition">
+                     Save
+                </button>
+                <button type="button" class="px-5 py-2 bg-gray-400 text-black font-semibold rounded-lg shadow hover:bg-gray-500 transition"
+                        @onclick="() => IsEditing = false">
+                     Cancel
+                </button>
+            </div>
+        </EditForm> *@
+    
+</div>
+
+@* @code {
+    private string ProfileImage = "images/default-profile.png";
+
+    private bool IsEditing = false;
+
+    private UserModel User = new UserModel
+    {
+        Name = "Clay Hendrixx",
+        Email = "botbot@gmail.com",
+        Phone = "09123456789"
+    };
+
+    private void SaveProfile()
+    {
+        IsEditing = false;
+    }
+
+    public class UserModel
+    {
+        public string Name { get; set; } = "";
+        public string Email { get; set; } = "";
+        public string Phone { get; set; } = "";
+    }
+} *@

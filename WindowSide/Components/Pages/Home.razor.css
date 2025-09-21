@@ -1,0 +1,15 @@
+﻿body{
+
+}
+
+h2 {
+    overflow-x: hidden !important 
+    max-width: 100% !important
+    font-size: 10px;
+}
+
+img {
+    max-width: 100%; !important;
+    overflow-x: hidden !important ;
+}
+
